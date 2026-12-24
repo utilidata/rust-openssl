@@ -190,6 +190,14 @@ pub enum OSSL_ENCODER_CTX {}
 pub enum OSSL_DECODER_CTX {}
 
 #[cfg(ossl300)]
+pub enum OSSL_STORE_CTX {}
+#[cfg(ossl300)]
+pub enum OSSL_STORE_INFO {}
+
+#[cfg(ossl300)]
+pub enum UI_METHOD {}
+
+#[cfg(ossl300)]
 pub type OSSL_PASSPHRASE_CALLBACK = Option<
     unsafe extern "C" fn(
         pass: *mut c_char,
